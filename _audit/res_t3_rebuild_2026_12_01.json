@@ -1,0 +1,1055 @@
+{
+  "built_from": {
+    "source": "D:\\chemdl\\_audit\\res_t3_unified_31tasks_2026_12_01.json",
+    "source_sha256": "7a59b19c858518c9587086166621732f10eb414cf8b384151e0762619e1e24a9",
+    "frozen_folds": "D:\\chemdl\\_audit\\corn_physical_split_2026_11_30.json",
+    "frozen_sha256": "88e5536eb10c760f9e8add51d56dd3e67cafa7ebcd23b283380a267c858c9825"
+  },
+  "command": "python _audit/t3_rebuild_2026_12_01.py",
+  "protocol": {
+    "tolerance": 0.005,
+    "tie_rule": "|ratio-1| <= tolerance",
+    "task_level": "mean over repeats per task, then paired across tasks",
+    "source_level": "mean over tasks within source, then paired across sources"
+  },
+  "verification": {
+    "n_tasks_total": 31,
+    "n_drift": 25,
+    "n_iid": 6,
+    "unique_names": 31,
+    "unmapped": [],
+    "stale_source_keys": [
+      "Corn_m5_to_mp5",
+      "Corn_m5_to_mp6"
+    ],
+    "n_source_groups": 12,
+    "corn_fold_sizes": [
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "corn_fold_union": 80,
+    "corn_fold_overlap_pairs": 0,
+    "corn_replaced": [
+      {
+        "old": "Corn_m5_to_mp5",
+        "new": "Corn_phys_m5_to_mp5",
+        "old_means": {
+          "grid8": 3.022,
+          "di_pls": 0.50203,
+          "coral": 0.49191,
+          "v1": 1.3573,
+          "v1_m100": 0.89525,
+          "v1_srcmse": 0.45259,
+          "v2": 0.49029
+        },
+        "new_means": {
+          "grid8": 3.07525,
+          "di_pls": 0.50724,
+          "coral": 0.50085,
+          "v1": 0.88206,
+          "v1_m100": 0.88206,
+          "v1_srcmse": 0.46862,
+          "v2": 0.49015
+        }
+      },
+      {
+        "old": "Corn_m5_to_mp6",
+        "new": "Corn_phys_m5_to_mp6",
+        "old_means": {
+          "grid8": 3.11496,
+          "di_pls": 0.54124,
+          "coral": 0.52513,
+          "v1": 0.42628,
+          "v1_m100": 0.42628,
+          "v1_srcmse": 0.43368,
+          "v2": 0.51942
+        },
+        "new_means": {
+          "grid8": 3.21485,
+          "di_pls": 0.53572,
+          "coral": 0.52185,
+          "v1": 0.44925,
+          "v1_m100": 0.44925,
+          "v1_srcmse": 0.45561,
+          "v2": 0.5098
+        }
+      }
+    ]
+  },
+  "task_level_25_drift": {
+    "v2_vs_v1": {
+      "n": 25,
+      "wins": 8,
+      "ties": 15,
+      "losses": 2,
+      "geom_ratio": 0.8884269483525521,
+      "median_pct": 0.0,
+      "wilcoxon_p": 0.03304694365260125,
+      "tasks": [
+        "Corn_phys_m5_to_mp5",
+        "Corn_phys_m5_to_mp6",
+        "Tablets_X1_to_X2",
+        "CRAW_Wheat_Moist",
+        "CRAW_Wheat_Prot",
+        "CRAW_Barley_Moist",
+        "CRAW_Barley_Prot",
+        "PeaForage_CP",
+        "PeaForage_ADF",
+        "PeaForage_NDF",
+        "AustrianSoil_SOC",
+        "AustrianSoil_TN",
+        "Melamine_R568_R862",
+        "S1_IDRC16_Wheat_A_to_B",
+        "S2_IDRC16_Wheat_A_to_C",
+        "M1_NeoSpectra_NEO1_to_NEO4",
+        "M2_NeoSpectra_NEO5_to_NEO6",
+        "M3_CRAW_Maize_Prot_Temp",
+        "M4_Milk_Fat_CrossCow",
+        "M5_Milk_Prot_CrossCow",
+        "L1_AustrianSoil_pH_Temp",
+        "L2_CRAW_Wheat_Moist_Temp",
+        "L3_CRAW_Wheat_5000_to_XDS",
+        "L4_Melamine_R562_to_R861",
+        "L5_Mango_Cal_to_Test1"
+      ]
+    },
+    "v2_vs_grid8": {
+      "n": 25,
+      "wins": 18,
+      "ties": 5,
+      "losses": 2,
+      "geom_ratio": 0.6297674645419159,
+      "median_pct": -11.51406900106574,
+      "wilcoxon_p": 0.00016230344772338867,
+      "tasks": [
+        "Corn_phys_m5_to_mp5",
+        "Corn_phys_m5_to_mp6",
+        "Tablets_X1_to_X2",
+        "CRAW_Wheat_Moist",
+        "CRAW_Wheat_Prot",
+        "CRAW_Barley_Moist",
+        "CRAW_Barley_Prot",
+        "PeaForage_CP",
+        "PeaForage_ADF",
+        "PeaForage_NDF",
+        "AustrianSoil_SOC",
+        "AustrianSoil_TN",
+        "Melamine_R568_R862",
+        "S1_IDRC16_Wheat_A_to_B",
+        "S2_IDRC16_Wheat_A_to_C",
+        "M1_NeoSpectra_NEO1_to_NEO4",
+        "M2_NeoSpectra_NEO5_to_NEO6",
+        "M3_CRAW_Maize_Prot_Temp",
+        "M4_Milk_Fat_CrossCow",
+        "M5_Milk_Prot_CrossCow",
+        "L1_AustrianSoil_pH_Temp",
+        "L2_CRAW_Wheat_Moist_Temp",
+        "L3_CRAW_Wheat_5000_to_XDS",
+        "L4_Melamine_R562_to_R861",
+        "L5_Mango_Cal_to_Test1"
+      ]
+    },
+    "v2_vs_di_pls": {
+      "n": 25,
+      "wins": 20,
+      "ties": 1,
+      "losses": 4,
+      "geom_ratio": 0.7639607329950838,
+      "median_pct": -13.301634243882631,
+      "wilcoxon_p": 0.006129205226898193,
+      "tasks": [
+        "Corn_phys_m5_to_mp5",
+        "Corn_phys_m5_to_mp6",
+        "Tablets_X1_to_X2",
+        "CRAW_Wheat_Moist",
+        "CRAW_Wheat_Prot",
+        "CRAW_Barley_Moist",
+        "CRAW_Barley_Prot",
+        "PeaForage_CP",
+        "PeaForage_ADF",
+        "PeaForage_NDF",
+        "AustrianSoil_SOC",
+        "AustrianSoil_TN",
+        "Melamine_R568_R862",
+        "S1_IDRC16_Wheat_A_to_B",
+        "S2_IDRC16_Wheat_A_to_C",
+        "M1_NeoSpectra_NEO1_to_NEO4",
+        "M2_NeoSpectra_NEO5_to_NEO6",
+        "M3_CRAW_Maize_Prot_Temp",
+        "M4_Milk_Fat_CrossCow",
+        "M5_Milk_Prot_CrossCow",
+        "L1_AustrianSoil_pH_Temp",
+        "L2_CRAW_Wheat_Moist_Temp",
+        "L3_CRAW_Wheat_5000_to_XDS",
+        "L4_Melamine_R562_to_R861",
+        "L5_Mango_Cal_to_Test1"
+      ]
+    },
+    "v1_srcmse_vs_v1": {
+      "n": 25,
+      "wins": 6,
+      "ties": 16,
+      "losses": 3,
+      "geom_ratio": 0.9723726756709209,
+      "median_pct": 0.0,
+      "wilcoxon_p": 0.1823383541807685,
+      "tasks": [
+        "Corn_phys_m5_to_mp5",
+        "Corn_phys_m5_to_mp6",
+        "Tablets_X1_to_X2",
+        "CRAW_Wheat_Moist",
+        "CRAW_Wheat_Prot",
+        "CRAW_Barley_Moist",
+        "CRAW_Barley_Prot",
+        "PeaForage_CP",
+        "PeaForage_ADF",
+        "PeaForage_NDF",
+        "AustrianSoil_SOC",
+        "AustrianSoil_TN",
+        "Melamine_R568_R862",
+        "S1_IDRC16_Wheat_A_to_B",
+        "S2_IDRC16_Wheat_A_to_C",
+        "M1_NeoSpectra_NEO1_to_NEO4",
+        "M2_NeoSpectra_NEO5_to_NEO6",
+        "M3_CRAW_Maize_Prot_Temp",
+        "M4_Milk_Fat_CrossCow",
+        "M5_Milk_Prot_CrossCow",
+        "L1_AustrianSoil_pH_Temp",
+        "L2_CRAW_Wheat_Moist_Temp",
+        "L3_CRAW_Wheat_5000_to_XDS",
+        "L4_Melamine_R562_to_R861",
+        "L5_Mango_Cal_to_Test1"
+      ]
+    },
+    "v1_m100_vs_v1": {
+      "n": 25,
+      "wins": 1,
+      "ties": 24,
+      "losses": 0,
+      "geom_ratio": 0.9988866610610461,
+      "median_pct": 0.0,
+      "wilcoxon_p": 0.31731050786291415,
+      "tasks": [
+        "Corn_phys_m5_to_mp5",
+        "Corn_phys_m5_to_mp6",
+        "Tablets_X1_to_X2",
+        "CRAW_Wheat_Moist",
+        "CRAW_Wheat_Prot",
+        "CRAW_Barley_Moist",
+        "CRAW_Barley_Prot",
+        "PeaForage_CP",
+        "PeaForage_ADF",
+        "PeaForage_NDF",
+        "AustrianSoil_SOC",
+        "AustrianSoil_TN",
+        "Melamine_R568_R862",
+        "S1_IDRC16_Wheat_A_to_B",
+        "S2_IDRC16_Wheat_A_to_C",
+        "M1_NeoSpectra_NEO1_to_NEO4",
+        "M2_NeoSpectra_NEO5_to_NEO6",
+        "M3_CRAW_Maize_Prot_Temp",
+        "M4_Milk_Fat_CrossCow",
+        "M5_Milk_Prot_CrossCow",
+        "L1_AustrianSoil_pH_Temp",
+        "L2_CRAW_Wheat_Moist_Temp",
+        "L3_CRAW_Wheat_5000_to_XDS",
+        "L4_Melamine_R562_to_R861",
+        "L5_Mango_Cal_to_Test1"
+      ]
+    }
+  },
+  "source_equal_weight": {
+    "v2_vs_v1": {
+      "n": 12,
+      "wins": 4,
+      "ties": 8,
+      "losses": 0,
+      "geom_ratio": 0.8719939920031207,
+      "median_pct": -0.016882128461614965,
+      "wilcoxon_p": 0.046875,
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ]
+    },
+    "v2_vs_grid8": {
+      "n": 12,
+      "wins": 9,
+      "ties": 2,
+      "losses": 1,
+      "geom_ratio": 0.574118287682715,
+      "median_pct": -15.012233939194598,
+      "wilcoxon_p": 0.01611328125,
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ]
+    },
+    "v2_vs_di_pls": {
+      "n": 12,
+      "wins": 10,
+      "ties": 0,
+      "losses": 2,
+      "geom_ratio": 0.7483853952838319,
+      "median_pct": -15.40271938396841,
+      "wilcoxon_p": 0.0771484375,
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ]
+    },
+    "v1_srcmse_vs_v1": {
+      "n": 12,
+      "wins": 4,
+      "ties": 7,
+      "losses": 1,
+      "geom_ratio": 0.964621606857681,
+      "median_pct": -0.15390328310287416,
+      "wilcoxon_p": 0.15625,
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ]
+    },
+    "v1_m100_vs_v1": {
+      "n": 12,
+      "wins": 1,
+      "ties": 11,
+      "losses": 0,
+      "geom_ratio": 0.99883462291596,
+      "median_pct": 0.0,
+      "wilcoxon_p": 1.0,
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ]
+    }
+  },
+  "source_equal_weight_logratio": {
+    "v2_vs_v1": {
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ],
+      "wins": 4,
+      "ties": 8,
+      "losses": 0,
+      "geom_ratio": 0.8834563625823262,
+      "median_pct": -0.09240348735780612,
+      "wilcoxon_p": 0.015625
+    },
+    "v2_vs_grid8": {
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ],
+      "wins": 9,
+      "ties": 2,
+      "losses": 1,
+      "geom_ratio": 0.5907409314515966,
+      "median_pct": -14.668515949091908,
+      "wilcoxon_p": 0.01611328125
+    },
+    "v2_vs_di_pls": {
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ],
+      "wins": 10,
+      "ties": 0,
+      "losses": 2,
+      "geom_ratio": 0.7399468731373917,
+      "median_pct": -15.397345528964602,
+      "wilcoxon_p": 0.04248046875
+    },
+    "v1_srcmse_vs_v1": {
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ],
+      "wins": 4,
+      "ties": 7,
+      "losses": 1,
+      "geom_ratio": 0.970656590057199,
+      "median_pct": -0.1599880028473888,
+      "wilcoxon_p": 0.15625
+    },
+    "v1_m100_vs_v1": {
+      "n_groups": 12,
+      "groups": [
+        "AustrianSoil",
+        "CRAW_Barley",
+        "CRAW_Maize",
+        "CRAW_Wheat",
+        "Corn",
+        "IDRC16",
+        "Mango",
+        "Melamine",
+        "Milk",
+        "NeoSpectra",
+        "PeaForage",
+        "Tablets"
+      ],
+      "wins": 1,
+      "ties": 11,
+      "losses": 0,
+      "geom_ratio": 0.9988402988475451,
+      "median_pct": 0.0,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "iid_controls": {
+    "Wheat_A1_iid": {
+      "kind": "iid_ctrl",
+      "grid8": 0.11648,
+      "per_method_pct_vs_grid8": {
+        "grid8": 0.0,
+        "di_pls": 161.659,
+        "coral": 450.97,
+        "v1": 0.0,
+        "v1_m100": 0.0,
+        "v1_srcmse": 0.0,
+        "v2": 0.258
+      }
+    },
+    "Walnut_Moist_iid": {
+      "kind": "iid_ctrl",
+      "grid8": 0.34748,
+      "per_method_pct_vs_grid8": {
+        "grid8": 0.0,
+        "di_pls": 52.979,
+        "coral": 68.649,
+        "v1": 0.046,
+        "v1_m100": 0.046,
+        "v1_srcmse": 0.046,
+        "v2": 0.046
+      }
+    },
+    "S3_TreeNSC_Sugars": {
+      "kind": "iid_ext",
+      "grid8": 0.6928,
+      "per_method_pct_vs_grid8": {
+        "grid8": 0.0,
+        "di_pls": 12.965,
+        "coral": 174.515,
+        "v1": 1.617,
+        "v1_m100": 1.617,
+        "v1_srcmse": 1.793,
+        "v2": 1.617
+      }
+    },
+    "S4_IFPEN_Hydrocarbon": {
+      "kind": "iid_ext",
+      "grid8": 0.0828,
+      "per_method_pct_vs_grid8": {
+        "grid8": 0.0,
+        "di_pls": 106.703,
+        "coral": 165.326,
+        "v1": -15.302,
+        "v1_m100": -15.302,
+        "v1_srcmse": -15.302,
+        "v2": -15.302
+      }
+    },
+    "S5_Wheat_A3_LowN": {
+      "kind": "iid_ext",
+      "grid8": 0.1277,
+      "per_method_pct_vs_grid8": {
+        "grid8": 0.0,
+        "di_pls": 105.795,
+        "coral": 228.027,
+        "v1": -0.282,
+        "v1_m100": -0.282,
+        "v1_srcmse": -0.282,
+        "v2": -1.746
+      }
+    },
+    "L6_OSSL_Mg_ext_iid": {
+      "kind": "iid_ext",
+      "grid8": 0.72245,
+      "per_method_pct_vs_grid8": {
+        "grid8": 0.0,
+        "di_pls": 5.299,
+        "coral": 6.248,
+        "v1": -0.202,
+        "v1_m100": -0.887,
+        "v1_srcmse": -0.202,
+        "v2": -0.202
+      }
+    }
+  },
+  "iid_worst_per_method": {
+    "grid8": {
+      "worst_pct": 0.0,
+      "worst_task": "Wheat_A1_iid"
+    },
+    "di_pls": {
+      "worst_pct": 161.659,
+      "worst_task": "Wheat_A1_iid"
+    },
+    "coral": {
+      "worst_pct": 450.97,
+      "worst_task": "Wheat_A1_iid"
+    },
+    "v1": {
+      "worst_pct": 1.617,
+      "worst_task": "S3_TreeNSC_Sugars"
+    },
+    "v1_m100": {
+      "worst_pct": 1.617,
+      "worst_task": "S3_TreeNSC_Sugars"
+    },
+    "v1_srcmse": {
+      "worst_pct": 1.793,
+      "worst_task": "S3_TreeNSC_Sugars"
+    },
+    "v2": {
+      "worst_pct": 1.617,
+      "worst_task": "S3_TreeNSC_Sugars"
+    }
+  },
+  "protocol_notes": {
+    "APF_Gu2026": "not re-run here: its GA selects 384 pipelines over a 3-dataset split; adoptable only after porting its split indices",
+    "UCT_LMIR": "reproduced separately (Python port + author duplex.m); its corn numbers match Table 1 (0.224 vs 0.22) but it is a different task set",
+    "Stage3": "K>0 arm; cannot share the K=0 protocol by construction",
+    "matched_vs_unmatched": "all self-built configs and Grid8/di-PLS/CORAL share the same frozen splits; APF/UCT/Stage3 need their own rows"
+  },
+  "tasks_main_table": {
+    "Corn_phys_m5_to_mp5": {
+      "kind": "corn_phys_split",
+      "means": {
+        "grid8": 3.07525,
+        "di_pls": 0.50724,
+        "coral": 0.50085,
+        "v1": 0.88206,
+        "v1_m100": 0.88206,
+        "v1_srcmse": 0.46862,
+        "v2": 0.49015
+      },
+      "source": "Corn",
+      "role": "drift"
+    },
+    "Corn_phys_m5_to_mp6": {
+      "kind": "corn_phys_split",
+      "means": {
+        "grid8": 3.21485,
+        "di_pls": 0.53572,
+        "coral": 0.52185,
+        "v1": 0.44925,
+        "v1_m100": 0.44925,
+        "v1_srcmse": 0.45561,
+        "v2": 0.5098
+      },
+      "source": "Corn",
+      "role": "drift"
+    },
+    "Tablets_X1_to_X2": {
+      "kind": "shift_inst",
+      "means": {
+        "grid8": 4.76676,
+        "di_pls": 1.47872,
+        "coral": 0.63024,
+        "v1": 0.57488,
+        "v1_m100": 0.57488,
+        "v1_srcmse": 0.57305,
+        "v2": 0.56208
+      },
+      "source": "Tablets",
+      "role": "drift"
+    },
+    "CRAW_Wheat_Moist": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 2.37765,
+        "di_pls": 1.41561,
+        "coral": 1.37875,
+        "v1": 0.97863,
+        "v1_m100": 0.97863,
+        "v1_srcmse": 0.99212,
+        "v2": 0.98883
+      },
+      "source": "CRAW_Wheat",
+      "role": "drift"
+    },
+    "CRAW_Wheat_Prot": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.74434,
+        "di_pls": 1.17698,
+        "coral": 2.59755,
+        "v1": 0.49485,
+        "v1_m100": 0.49485,
+        "v1_srcmse": 0.57294,
+        "v2": 0.4868
+      },
+      "source": "CRAW_Wheat",
+      "role": "drift"
+    },
+    "CRAW_Barley_Moist": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.64948,
+        "di_pls": 0.71889,
+        "coral": 0.76205,
+        "v1": 0.58741,
+        "v1_m100": 0.58741,
+        "v1_srcmse": 0.58741,
+        "v2": 0.58741
+      },
+      "source": "CRAW_Barley",
+      "role": "drift"
+    },
+    "CRAW_Barley_Prot": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.28987,
+        "di_pls": 0.51107,
+        "coral": 0.47156,
+        "v1": 0.28116,
+        "v1_m100": 0.28116,
+        "v1_srcmse": 0.27849,
+        "v2": 0.28116
+      },
+      "source": "CRAW_Barley",
+      "role": "drift"
+    },
+    "PeaForage_CP": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 1.28235,
+        "di_pls": 1.38164,
+        "coral": 1.08807,
+        "v1": 1.17365,
+        "v1_m100": 1.17365,
+        "v1_srcmse": 1.15338,
+        "v2": 1.17694
+      },
+      "source": "PeaForage",
+      "role": "drift"
+    },
+    "PeaForage_ADF": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 1.83686,
+        "di_pls": 1.67128,
+        "coral": 1.47573,
+        "v1": 1.6315,
+        "v1_m100": 1.6315,
+        "v1_srcmse": 1.62689,
+        "v2": 1.62536
+      },
+      "source": "PeaForage",
+      "role": "drift"
+    },
+    "PeaForage_NDF": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 1.56835,
+        "di_pls": 1.38858,
+        "coral": 1.14192,
+        "v1": 1.3227,
+        "v1_m100": 1.3227,
+        "v1_srcmse": 1.29472,
+        "v2": 1.3115
+      },
+      "source": "PeaForage",
+      "role": "drift"
+    },
+    "AustrianSoil_SOC": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.96742,
+        "di_pls": 0.47521,
+        "coral": 0.60708,
+        "v1": 0.85412,
+        "v1_m100": 0.85412,
+        "v1_srcmse": 0.85412,
+        "v2": 0.85412
+      },
+      "source": "AustrianSoil",
+      "role": "drift"
+    },
+    "AustrianSoil_TN": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 1.42957,
+        "di_pls": 0.47985,
+        "coral": 0.76059,
+        "v1": 1.42957,
+        "v1_m100": 1.42957,
+        "v1_srcmse": 1.21749,
+        "v2": 1.42957
+      },
+      "source": "AustrianSoil",
+      "role": "drift"
+    },
+    "Melamine_R568_R862": {
+      "kind": "shift_concept",
+      "means": {
+        "grid8": 0.38394,
+        "di_pls": 0.17373,
+        "coral": 0.15624,
+        "v1": 0.1809,
+        "v1_m100": 0.1809,
+        "v1_srcmse": 0.1809,
+        "v2": 0.15062
+      },
+      "source": "Melamine",
+      "role": "drift"
+    },
+    "S1_IDRC16_Wheat_A_to_B": {
+      "kind": "shift_inst",
+      "means": {
+        "grid8": 0.3564,
+        "di_pls": 0.17965,
+        "coral": 0.2771,
+        "v1": 0.3491,
+        "v1_m100": 0.3491,
+        "v1_srcmse": 0.3491,
+        "v2": 0.18142
+      },
+      "source": "IDRC16",
+      "role": "drift"
+    },
+    "S2_IDRC16_Wheat_A_to_C": {
+      "kind": "shift_inst",
+      "means": {
+        "grid8": 0.92776,
+        "di_pls": 0.28517,
+        "coral": 0.40231,
+        "v1": 0.47987,
+        "v1_m100": 0.47987,
+        "v1_srcmse": 0.47987,
+        "v2": 0.33697
+      },
+      "source": "IDRC16",
+      "role": "drift"
+    },
+    "M1_NeoSpectra_NEO1_to_NEO4": {
+      "kind": "shift_inst",
+      "means": {
+        "grid8": 0.89194,
+        "di_pls": 0.67904,
+        "coral": 0.74146,
+        "v1": 0.64542,
+        "v1_m100": 0.64542,
+        "v1_srcmse": 0.64542,
+        "v2": 0.64498
+      },
+      "source": "NeoSpectra",
+      "role": "drift"
+    },
+    "M2_NeoSpectra_NEO5_to_NEO6": {
+      "kind": "shift_inst",
+      "means": {
+        "grid8": 0.69644,
+        "di_pls": 0.70519,
+        "coral": 0.66189,
+        "v1": 0.66091,
+        "v1_m100": 0.64276,
+        "v1_srcmse": 0.6461,
+        "v2": 0.66091
+      },
+      "source": "NeoSpectra",
+      "role": "drift"
+    },
+    "M3_CRAW_Maize_Prot_Temp": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.81888,
+        "di_pls": 1.18995,
+        "coral": 1.28395,
+        "v1": 1.04764,
+        "v1_m100": 1.04764,
+        "v1_srcmse": 1.04764,
+        "v2": 1.04764
+      },
+      "source": "CRAW_Maize",
+      "role": "drift"
+    },
+    "M4_Milk_Fat_CrossCow": {
+      "kind": "shift_cow",
+      "means": {
+        "grid8": 0.14062,
+        "di_pls": 0.32698,
+        "coral": 0.36395,
+        "v1": 0.14075,
+        "v1_m100": 0.14075,
+        "v1_srcmse": 0.14075,
+        "v2": 0.14075
+      },
+      "source": "Milk",
+      "role": "drift"
+    },
+    "M5_Milk_Prot_CrossCow": {
+      "kind": "shift_cow",
+      "means": {
+        "grid8": 0.16096,
+        "di_pls": 0.86072,
+        "coral": 0.85052,
+        "v1": 0.16096,
+        "v1_m100": 0.16096,
+        "v1_srcmse": 0.16096,
+        "v2": 0.16096
+      },
+      "source": "Milk",
+      "role": "drift"
+    },
+    "L1_AustrianSoil_pH_Temp": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.49392,
+        "di_pls": 0.52985,
+        "coral": 0.66418,
+        "v1": 0.53211,
+        "v1_m100": 0.53211,
+        "v1_srcmse": 0.52968,
+        "v2": 0.53211
+      },
+      "source": "AustrianSoil",
+      "role": "drift"
+    },
+    "L2_CRAW_Wheat_Moist_Temp": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.44261,
+        "di_pls": 0.8291,
+        "coral": 0.83511,
+        "v1": 0.42373,
+        "v1_m100": 0.42373,
+        "v1_srcmse": 0.42373,
+        "v2": 0.42373
+      },
+      "source": "CRAW_Wheat",
+      "role": "drift"
+    },
+    "L3_CRAW_Wheat_5000_to_XDS": {
+      "kind": "shift_inst",
+      "means": {
+        "grid8": 0.2103,
+        "di_pls": 0.58073,
+        "coral": 0.59577,
+        "v1": 0.2103,
+        "v1_m100": 0.2103,
+        "v1_srcmse": 0.2103,
+        "v2": 0.2103
+      },
+      "source": "CRAW_Wheat",
+      "role": "drift"
+    },
+    "L4_Melamine_R562_to_R861": {
+      "kind": "shift_concept",
+      "means": {
+        "grid8": 0.43875,
+        "di_pls": 0.19585,
+        "coral": 0.15673,
+        "v1": 0.52987,
+        "v1_m100": 0.52987,
+        "v1_srcmse": 0.52987,
+        "v2": 0.14931
+      },
+      "source": "Melamine",
+      "role": "drift"
+    },
+    "L5_Mango_Cal_to_Test1": {
+      "kind": "shift_year",
+      "means": {
+        "grid8": 0.43224,
+        "di_pls": 0.63712,
+        "coral": 0.59759,
+        "v1": 0.43224,
+        "v1_m100": 0.43224,
+        "v1_srcmse": 0.43224,
+        "v2": 0.43224
+      },
+      "source": "Mango",
+      "role": "drift"
+    },
+    "Wheat_A1_iid": {
+      "kind": "iid_ctrl",
+      "means": {
+        "grid8": 0.11648,
+        "di_pls": 0.30478,
+        "coral": 0.64177,
+        "v1": 0.11648,
+        "v1_m100": 0.11648,
+        "v1_srcmse": 0.11648,
+        "v2": 0.11678
+      },
+      "source": null,
+      "role": "iid_control"
+    },
+    "Walnut_Moist_iid": {
+      "kind": "iid_ctrl",
+      "means": {
+        "grid8": 0.34748,
+        "di_pls": 0.53157,
+        "coral": 0.58602,
+        "v1": 0.34764,
+        "v1_m100": 0.34764,
+        "v1_srcmse": 0.34764,
+        "v2": 0.34764
+      },
+      "source": null,
+      "role": "iid_control"
+    },
+    "S3_TreeNSC_Sugars": {
+      "kind": "iid_ext",
+      "means": {
+        "grid8": 0.6928,
+        "di_pls": 0.78262,
+        "coral": 1.90184,
+        "v1": 0.704,
+        "v1_m100": 0.704,
+        "v1_srcmse": 0.70522,
+        "v2": 0.704
+      },
+      "source": null,
+      "role": "iid_control"
+    },
+    "S4_IFPEN_Hydrocarbon": {
+      "kind": "iid_ext",
+      "means": {
+        "grid8": 0.0828,
+        "di_pls": 0.17115,
+        "coral": 0.21969,
+        "v1": 0.07013,
+        "v1_m100": 0.07013,
+        "v1_srcmse": 0.07013,
+        "v2": 0.07013
+      },
+      "source": null,
+      "role": "iid_control"
+    },
+    "S5_Wheat_A3_LowN": {
+      "kind": "iid_ext",
+      "means": {
+        "grid8": 0.1277,
+        "di_pls": 0.2628,
+        "coral": 0.41889,
+        "v1": 0.12734,
+        "v1_m100": 0.12734,
+        "v1_srcmse": 0.12734,
+        "v2": 0.12547
+      },
+      "source": null,
+      "role": "iid_control"
+    },
+    "L6_OSSL_Mg_ext_iid": {
+      "kind": "iid_ext",
+      "means": {
+        "grid8": 0.72245,
+        "di_pls": 0.76073,
+        "coral": 0.76759,
+        "v1": 0.72099,
+        "v1_m100": 0.71604,
+        "v1_srcmse": 0.72099,
+        "v2": 0.72099
+      },
+      "source": null,
+      "role": "iid_control"
+    }
+  }
+}

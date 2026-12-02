@@ -29,7 +29,14 @@ def stretched_sigmoid(z: torch.Tensor, bound: float = 3.5) -> torch.Tensor:
     「精确恒等起点」与「高灵敏度可微梯度」。
     """
     s0 = 1.0 / (1.0 + math.exp(bound))
-    return ((torch.sigmoid(z) - s0) / (1.0 - 2.0 * s0)).clamp(0.0, 1.0)
+    base = torch.sigmoid(z)
+    smooth = (base - s0) / (1.0 - 2.0 * s0)
+    hard = smooth.clamp(0.0, 1.0)
+    # Straight-through: forward keeps the exact 0/1 boundary (design intent), but the
+    # backward pass flows through the unclamped `smooth`, so parameters initialised at
+    # the boundary (e.g. logit_sg_mix=-4.0) still receive a non-zero gradient and can
+    # leave the dead zone. Without this, clamp() gives grad=0 and the parameter is frozen.
+    return hard + (smooth - smooth.detach())
 
 
 # --------------------------------------------------------------------------- #
@@ -1323,10 +1330,15 @@ def fit_bilevel_diffprep(
             # 1-SE 规则：显式记录每个起点的自由度 dof（anchor=0 < fixed_sg=6 < full=12 < sg1_res=30），
             # 严禁用 "-score" 代理复杂度（否则会在 1-SE 带内反选误差最大且更复杂的过拟合候选）。
             _sq = getattr(model, "_last_loo_sq", None)
+            # True parametric complexity: raw/snv carry the 4 continuous physical
+            # parameters (wc, ws, alpha, sigma); an SG branch adds its mixing weight (5);
+            # sg1_res carries the residual SG bank (33). The previous assignment gave the
+            # SG anchors dof=6 while raw/snv got 12, which made the 1-SE band bias every
+            # tie towards the SG anchors -- that inversion is fixed here.
             cand_dof = (
-                30 if sg_mode == "sg1_res"
-                else (6 if (sg_mode in ("sg1_fixed", "sg2_fixed") and not use_als_s) else (12 + (2 if use_als_s else 0)))
-            ) + (2 if use_sample_gate else 0)
+                33 if sg_mode == "sg1_res"
+                else (5 if sg_mode in ("sg1_fixed", "sg2_fixed") else 4)
+            ) + (1 if use_als_s else 0) + (2 if use_sample_gate else 0)
             cands.append((score, loo_rmse, model, _sq, cand_dof))
 
         # 先按分数找最优，再用标准 Breiman 1-SE 规则：在「最优 + 1*SE」带内选显式 dof 最小者（同 dof 取 score 最低者）
@@ -1334,7 +1346,21 @@ def fit_bilevel_diffprep(
         best_score, best_raw_loo, best_model, _, _ = cands[0]
         if len(cands) > 1 and cands[0][3] is not None and len(cands[0][3]) > 1:
             _sq0 = cands[0][3]
-            _se = float(_sq0.std(unbiased=True).item() / max(len(_sq0) ** 0.5, 1.0))
+            _se_single = float(_sq0.std(unbiased=True).item() / max(len(_sq0) ** 0.5, 1.0))
+            # Paired standard error: all candidates are scored on the SAME LOO samples,
+            # so their residuals are strongly correlated and the relevant bandwidth is the
+            # SE of the per-sample DIFFERENCE against the leading candidate, not the SE of
+            # one model's residuals. Measured on Tablets_X1 the single-model SE is 0.0387
+            # while the paired SE is 0.0120 -- i.e. the unpaired rule was 3.2x too wide and
+            # demoted genuinely better candidates back to the SG anchor.
+            _ds = []
+            for _c in cands[1:]:
+                if _c[3] is not None and len(_c[3]) == len(_sq0):
+                    _d = _c[3] - _sq0
+                    _ds.append(float(_d.std(unbiased=True).item() / max(len(_d) ** 0.5, 1.0)))
+            _se = float(np.median(_ds)) if _ds else _se_single
+            if not np.isfinite(_se) or _se <= 0:
+                _se = _se_single
             _thr = cands[0][0] + 1.0 * _se
             _band = [c for c in cands if c[0] <= _thr]
             if len(_band) > 1:

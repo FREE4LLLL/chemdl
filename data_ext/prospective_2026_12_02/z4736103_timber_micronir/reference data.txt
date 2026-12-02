@@ -1,0 +1,113 @@
+spiecimen code	test type	replicae	lamelae#	species	surface	origin board number	density (kg/m³)	MoE (Mpa)	moisture content (%)	"Ra
+[µm]_along"	"Rq
+[µm]_along"	"Ra
+[µm]_perpendicular"	"Rq
+[µm]_perpendicular"	overall delamination [%]	"number of ""o"" - outside"	"number of ""i"" inside"	"number of ""n"" nothing"	"number of ""m"" -max"	"number of ""b"" - knot"	total delamination length (mm)
+IA1	I	A	1	beech	planed, sharp knifes	21	765,2	15521	7	5,688	7,272	6,017	8,582	27,19954649	7	2	5	0	0	285
+IA2	I	A	2	beech	planed, sharp knifes	30	757,1	15540	7	7,88	10,147	6,91	9,449	27,19954649	20	4	0	0	0	1137
+IA3	I	A	3	beech	planed, sharp knifes	23	727,1	16012	7	5,601	7,498	6,509	9,338	27,19954649	7	2	4	0	0	155
+IA4	I	A	4	beech	planed, sharp knifes	23	694,8	16012	7	5,488	7,321	6,218	8,646	27,19954649	1	0	11	0	0	4
+IA5	I	A	5	beech	planed, sharp knifes	14	651,4	14572	7	5,263	6,592	6,892	9,361	27,19954649	1	10	2	0	0	818
+IA6	I	A	6	beech	planed, sharp knifes	34	653,8	13535	7	5,803	7,863	7,138	10,189	27,19954649						
+IB1	I	B	1	beech	planed, sharp knifes	24	763,3	15354	7	4,874	6,952	6,393	9,015	22,15419501	11	3	1	1	0	429
+IB2	I	B	2	beech	planed, sharp knifes	3	747,6	15525	7	5,867	7,614	6,949	9,016	22,15419501	7	1	5	0	0	363
+IB3	I	B	3	beech	planed, sharp knifes	11	684,3	14735	7	3,247	4,142	7,742	10,258	22,15419501	16	5	0	0	0	691
+IB4	I	B	4	beech	planed, sharp knifes	23	730	16012	7	5,845	7,262	4,552	6,776	22,15419501	5	3	8	0	0	177
+IB5	I	B	5	beech	planed, sharp knifes	2	661,9	13740	7	5,523	7,221	9,291	11,92	22,15419501	11	0	2	0	0	294
+IB6	I	B	6	beech	planed, sharp knifes	39	660	13781	7	3,318	4,304	7,265	10,126	22,15419501						
+IC1	I	C	1	beech	planed, sharp knifes	21	763,3	15521	7	3,812	4,825	6,805	9,018	21,24716553	14	6	0	1	0	800
+IC2	I	C	2	beech	planed, sharp knifes	26	757,1	15185	7	6,903	9,545	4,483	6,187	21,24716553	8	5	4	0	0	229
+IC3	I	C	3	beech	planed, sharp knifes	23	730,5	16012	7	5,362	6,825	7,437	10,033	21,24716553	19	3	0	0	0	540
+IC4	I	C	4	beech	planed, sharp knifes	28	689,5	16272	7	7,407	9,966	7,138	9,627	21,24716553	8	6	3	0	0	254
+IC5	I	C	5	beech	planed, sharp knifes	35	647,1	14223	7	6,417	8,537	8,365	11,234	21,24716553	5	0	7	0	0	51
+IC6	I	C	6	beech	planed, sharp knifes	22	639	13392	7	4,824	6,398	7,628	10,414	21,24716553						
+IIA1	II	A	1	beech	planed, dull knifes	30	741,4	15540	7	3,267	4,218	6,445	8,328	95,88505747	2	0	0	11	0	1712
+IIA2	II	A	2	beech	planed, dull knifes	9	803,8	14334	7	3,193	4,004	3,854	5,222	95,88505747	4	1	0	8	0	1682
+IIA3	II	A	3	beech	planed, dull knifes	16	687,6	13872	7	5,047	6,368	6,071	7,81	95,88505747	4	1	0	9	0	1554,5
+IIA4	II	A	4	beech	planed, dull knifes	37	721	14642	7	3,635	4,465	6,837	8,834	95,88505747	3	0	0	10	0	1653,5
+IIA5	II	A	5	beech	planed, dull knifes	36	655,7	12728	7	3,858	5,317	5,478	7,818	95,88505747	0	0	0	12	0	1740
+IIA6	II	A	6	beech	planed, dull knifes	35	653,8	14223	7	4,22	5,157	4,991	6,314	95,88505747						
+IIB1	II	B	1	beech	planed, dull knifes	12	753,8	15972	7	3,303	4,116	4,222	5,372	97,75287356	2	0	0	10	0	1731
+IIB2	II	B	2	beech	planed, dull knifes	24	754,8	15354	7	5,244	6,281	4,51	5,883	97,75287356	3	0	0	10	0	1727
+IIB3	II	B	3	beech	planed, dull knifes	37	716,7	14642	7	3,007	4,422	5,585	7,722	97,75287356	0	0	0	12	0	1740
+IIB4	II	B	4	beech	planed, dull knifes	33	664,3	14736	7	2,876	3,647	3,78	5,011	97,75287356	2	1	0	10	0	1715,5
+IIB5	II	B	5	beech	planed, dull knifes	22	638,1	13392	7	5,089	6,543	5,421	7,472	97,75287356	2	10	0	0	0	1591
+IIB6	II	B	6	beech	planed, dull knifes	36	717,1	12728	7	2,584	3,263	4,561	5,803	97,75287356						
+IIC1	II	C	1	beech	planed, dull knifes	24	756,2	15354	7	2,983	3,787	5,774	8,06	91,51927438	1	0	0	11	0	1751,5
+IIC2	II	C	2	beech	planed, dull knifes	26	745,7	15185	7	4,298	5,591	6,847	8,764	91,51927438	0	0	0	12	0	1764
+IIC3	II	C	3	beech	planed, dull knifes	18	716,2	16653	7	5,72	6,71	7,507	9,334	91,51927438	18	2	0	2	0	1459
+IIC4	II	C	4	beech	planed, dull knifes	7	663,8	13997	7	3,926	4,739	8,26	10,091	91,51927438	10	8	0	2	0	1377
+IIC5	II	C	5	beech	planed, dull knifes	14	649,5	14572	7	5,28	6,873	6,117	7,599	91,51927438	6	0	0	6	0	1720,5
+IIC6	II	C	6	beech	planed, dull knifes	36	594,3	12728	7	4,196	5,827	5,336	7,068	91,51927438						
+IIIA1	III	A	1	beech	sanded, P100	7	698,6	13997	7	8,551	10,794	7,389	9,546	9,450113379	1	0	11	0	0	11
+IIIA2	III	A	2	beech	sanded, P100	21	756,2	15521	7	7,5715	9,6085	8,464	10,742	9,450113379	20	0	0	0	0	617,5
+IIIA3	III	A	3	beech	sanded, P100	10	715,7	14269	7	7,5715	9,6085	8,464	10,742	9,450113379	0	5	7	0	0	56
+IIIA4	III	A	4	beech	sanded, P100	30	762,4	15540	7	7,5715	9,6085	8,464	10,742	9,450113379	0	2	10	0	0	45,5
+IIIA5	III	A	5	beech	sanded, P100	39	646,7	13781	7	7,5715	9,6085	8,464	10,742	9,450113379	4	2	7	0	0	103,5
+IIIA6	III	A	6	beech	sanded, P100	29	602,4	12712	7	6,592	8,423	9,539	11,938	9,450113379						
+IIIB1	III	B	1	beech	sanded, P100	30	771,9	15540	7	7,573	9,399	7,98	10,832	8,560090703	8	1	4	0	0	201,5
+IIIB2	III	B	2	beech	sanded, P100	16	740	13872	7	7,5715	9,6085	8,464	10,742	8,560090703	1	0	11	0	0	11
+IIIB3	III	B	3	beech	sanded, P100	28	693,8	16272	7	7,5715	9,6085	8,464	10,742	8,560090703	6	5	2	0	0	112
+IIIB4	III	B	4	beech	sanded, P100	23	719,5	16012	7	7,5715	9,6085	8,464	10,742	8,560090703	7	2	4	0	0	235,5
+IIIB5	III	B	5	beech	sanded, P100	34	674,3	13535	7	7,5715	9,6085	8,464	10,742	8,560090703	6	4	4	0	0	195
+IIIB6	III	B	6	beech	sanded, P100	34	661,4	13535	7	7,445	9,507	7,756	9,771	8,560090703						
+IIIC1	III	C	1	beech	sanded, P100	9	820,5	14334	7	8,924	11,404	7,144	9,203	16,09977324	7	0	6	0	0	54,5
+IIIC2	III	C	2	beech	sanded, P100	3	740	15525	7	7,5715	9,6085	8,464	10,742	16,09977324	21	3	0	0	0	792
+IIIC3	III	C	3	beech	sanded, P100	20	725,2	16929	7	7,5715	9,6085	8,464	10,742	16,09977324	4	8	3	0	0	399,5
+IIIC4	III	C	4	beech	sanded, P100	16	706,7	13872	7	7,5715	9,6085	8,464	10,742	16,09977324	0	0	12	0	0	0
+IIIC5	III	C	5	beech	sanded, P100	22	642,4	13392	7	7,5715	9,6085	8,464	10,742	16,09977324	0	6	6	0	0	174
+IIIC6	III	C	6	beech	sanded, P100	33	677,1	14736	7	6,117	7,635	8,301	10,44	16,09977324						
+IVA1	IV	A	1	beech	planed, sharp knifes, defects	8	663,3	14177	7	5,776	7,608	7,727	10,215	38,35600907	2	7	3	0	2	496
+IVA2	IV	A	2	beech	planed, sharp knifes, defects	2	705,2	13740	7	10,171	12,673	4,728	6,483	38,35600907	7	5	0	0	3	354
+IVA3	IV	A	3	beech	planed, sharp knifes, defects	13	707,1	11467	7	4,97	6,352	5,468	7,24	38,35600907	8	7	0	0	5	470
+IVA4	IV	A	4	beech	planed, sharp knifes, defects	1	693,3	12782	7	4,03	5,648	7,697	10,168	38,35600907	14	7	0	0	0	1185
+IVA5	IV	A	5	beech	planed, sharp knifes, defects	10	671,4	14269	7	6,726	8,179	6,522	8,774	38,35600907	12	9	0	1	0	878
+IVA6	IV	A	6	beech	planed, sharp knifes, defects	5	767,6	13780	7	5,491	7,53	3,064	4,648	38,35600907						
+IVB1	IV	B	1	beech	planed, sharp knifes, defects	4	739	12735	7	5,625	7,304	4,425	6,552	51,93103448	3	6	1	1	6	763
+IVB2	IV	B	2	beech	planed, sharp knifes, defects	25	749,5	11058	7	4,049	5,368	5,655	8,232	51,93103448	8	1	0	4	1	1352
+IVB3	IV	B	3	beech	planed, sharp knifes, defects	12	778,6	15972	7	2,458	3,289	9,328	11,747	51,93103448	8	9	0	0	4	724
+IVB4	IV	B	4	beech	planed, sharp knifes, defects	9	749	14334	7	5,852	8,182	5,114	7,103	51,93103448	9	8	0	0	1	1019
+IVB5	IV	B	5	beech	planed, sharp knifes, defects	1	686,7	12782	7	5,28	6,851	5,373	7,367	51,93103448	12	6	0	1	7	660
+IVB6	IV	B	6	beech	planed, sharp knifes, defects	10	686,7	14269	7	5,596	7,494	5,988	8,432	51,93103448						
+IVC1	IV	C	1	beech	planed, sharp knifes, defects	4	756,2	12735	7	4,105	5,898	6,099	8,522	35,430839	11	10	0	2	0	964
+IVC2	IV	C	2	beech	planed, sharp knifes, defects	1	672,4	12782	7	9,192	11,283	9,192	11,283	35,430839	2	3	4	0	6	66
+IVC3	IV	C	3	beech	planed, sharp knifes, defects	3	770	15525	7	6,342	8,295	6,075	8,443	35,430839	3	6	2	0	3	626
+IVC4	IV	C	4	beech	planed, sharp knifes, defects	6	661	15137	7	6,855	9,077	7,869	10,707	35,430839	13	3	0	3	5	1189
+IVC5	IV	C	5	beech	planed, sharp knifes, defects	4	706,2	12735	7	7,227	8,861	5,738	7,709	35,430839	1	8	4	0	0	280
+IVC6	IV	C	6	beech	planed, sharp knifes, defects	5	750,5	13780	7	3,397	4,538	5,532	8,384	35,430839						
+VA1	V	A	1	beech	planed, sharp knifes, moisture	28	773,3	16272	15	5,01	6,665	6,113	8,517	18,99092971	5	0	7	0	0	200
+VA2	V	A	2	beech	planed, sharp knifes, moisture	31	754,3	15503	7	7,855	10,046	7,149	9,572	18,99092971	7	1	4	2	0	560
+VA3	V	A	3	beech	planed, sharp knifes, moisture	5	782,4	13780	4	3,296	4,589	4,438	6,313	18,99092971	5	2	6	0	0	261
+VA4	V	A	4	beech	planed, sharp knifes, moisture	20	731,9	16929	15	2,241	2,861	5,868	8,283	18,99092971	12	2	0	0	0	369
+VA5	V	A	5	beech	planed, sharp knifes, moisture	1	667,6	12782	7	6,352	8,362	7,577	10,019	18,99092971	7	2	4	1	0	285
+VA6	V	A	6	beech	planed, sharp knifes, moisture	31	731,9	15503	4	7,147	9,205	8,309	10,775	18,99092971						
+VB1	V	B	1	beech	planed, sharp knifes, moisture	18	770	16653	15	4,577	5,889	5,857	8,056	21,83333333	11	0	2	0	0	156
+VB2	V	B	2	beech	planed, sharp knifes, moisture	37	617,6	14642	7	8,494	10,872	8,3	11,214	21,83333333	13	3	2	0	0	404
+VB3	V	B	3	beech	planed, sharp knifes, moisture	5	776,7	13780	4	5,869	7,418	4,789	6,854	21,83333333	5	3	6	0	0	152
+VB4	V	B	4	beech	planed, sharp knifes, moisture	19	672,9	13318	15	5,969	7,629	6,689	9,326	21,83333333	3	3	7	0	0	310,5
+VB5	V	B	5	beech	planed, sharp knifes, moisture	38	615,2	13552	7	7,887	9,63	9,217	11,563	21,83333333	13	1	1	2	0	877
+VB6	V	B	6	beech	planed, sharp knifes, moisture	25	711,9	11058	4	5,73	8,155	7,848	10,103	21,83333333						
+VC1	V	C	1	beech	planed, sharp knifes, moisture	18	733,8	16653	15	6,095	7,605	6,488	8,79	7,982758621	12	0	2	0	0	238
+VC2	V	C	2	beech	planed, sharp knifes, moisture	25	714,8	11058	7	6,228	7,527	6,228	7,527	7,982758621	6	1	7	0	0	156
+VC3	V	C	3	beech	planed, sharp knifes, moisture	24	747,6	15354	4	7,027	8,861	4,488	5,941	7,982758621	0	0	12	0	0	0
+VC4	V	C	4	beech	planed, sharp knifes, moisture	2	643,8	13740	15	6,611	8,448	7,624	10,308	7,982758621	0	4	8	0	0	81,5
+VC5	V	C	5	beech	planed, sharp knifes, moisture	38	627,6	13552	7	8,346	11,027	9,755	12,612	7,982758621	9	4	3	0	0	219
+VC6	V	C	6	beech	planed, sharp knifes, moisture	27	685,7	15841	4	5,943	7,91	7,013	9,361	7,982758621						
+XIA1	XI	A	1	beech	planed, sharp knifes, primerd	28	739,5	16272	7	4,401	6,457	6,021	8,462	3,424036281	0	0	12	0	0	0
+XIA2	XI	A	2	beech	planed, sharp knifes, primerd	32	734,3	16106	7	6,218	8,189	4,167	5,732	3,424036281	3	0	10	0	0	66
+XIA3	XI	A	3	beech	planed, sharp knifes, primerd	20	726,2	16929	7	2,659	3,386	6,583	8,822	3,424036281	1	0	11	0	0	41
+XIA4	XI	A	4	beech	planed, sharp knifes, primerd	28	706,2	16272	7	5,676	7,597	6,429	8,392	3,424036281	3	0	10	0	0	73
+XIA5	XI	A	5	beech	planed, sharp knifes, primerd	39	659,5	13781	7	6,91	9,038	6,551	9,552	3,424036281	3	0	10	0	0	122
+XIA6	XI	A	6	beech	planed, sharp knifes, primerd	33	644,3	14736	7	3,251	4,023	8,6	11,233	3,424036281						
+XIB1	XI	B	1	beech	planed, sharp knifes, primerd	5	787,1	13780	7	4,682	6,134	5,255	7,841	1,632653061	6	1	6	0	0	72
+XIB2	XI	B	2	beech	planed, sharp knifes, primerd	3	745,7	15525	7	5,333	7,098	6,864	8,851	1,632653061	3	0	9	0	0	20
+XIB3	XI	B	3	beech	planed, sharp knifes, primerd	12	722,9	15972	7	1,998	2,711	5,95	8,225	1,632653061	1	0	11	0	0	7
+XIB4	XI	B	4	beech	planed, sharp knifes, primerd	27	695,7	15841	7	8,086	9,673	7,009	9,372	1,632653061	2	0	10	0	0	38
+XIB5	XI	B	5	beech	planed, sharp knifes, primerd	29	615,7	12712	7	4,396	5,959	8,325	10,768	1,632653061	2	0	10	0	0	7
+XIB6	XI	B	6	beech	planed, sharp knifes, primerd	35	653,8	14223	7	5,643	7,336	6,335	8,66	1,632653061						
+XIC1	XI	C	1	beech	planed, sharp knifes, primerd	30	772,4	15540	7	5,952	7,895	6,476	8,889	0,49086758	1	0	11	0	0	8
+XIC2	XI	C	2	beech	planed, sharp knifes, primerd	21	748,6	15521	7	6,949	8,675	8,113	10,651	0,49086758	2	0	10	0	0	22
+XIC3	XI	C	3	beech	planed, sharp knifes, primerd	20	720,5	16929	7	5,432	7,197	4,912	7,285	0,49086758	1	0	11	0	0	6
+XIC4	XI	C	4	beech	planed, sharp knifes, primerd	12	701	15972	7	5,386	6,77	6,782	9,42	0,49086758	1	0	11	0	0	4
+XIC5	XI	C	5	beech	planed, sharp knifes, primerd	29	605,2	12712	7	8,402	10,631	6,862	9,518	0,49086758	1	0	11	0	0	3
+XIC6	XI	C	6	beech	planed, sharp knifes, primerd	38	635,2	13552	7	4,511	6,115	7,239	9,815	0,49086758						

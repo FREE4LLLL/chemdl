@@ -1,0 +1,5 @@
+# The original hashes cover file bytes, including original line endings.
+* -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.xlsx binary
+*.png binary
+data_ext/**/*.txt binary

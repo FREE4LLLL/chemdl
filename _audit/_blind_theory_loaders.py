@@ -32,11 +32,8 @@ def file_sha256_lf(path: Path) -> str:
 
 
 def git_blob_sha256(root: Path, rev: str, rel_path: str, lf_normalize: bool = True) -> str:
-    """Compute SHA-256 of `<rev>:<rel_path>` from Git object database, with working-tree fallback for clean clones."""
-    try:
-        raw = subprocess.check_output(["git", "show", f"{rev}:{rel_path}"], cwd=root, stderr=subprocess.DEVNULL)
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        raw = (root / rel_path).read_bytes()
+    """Compute SHA-256 of `<rev>:<rel_path>` directly from Git object database."""
+    raw = subprocess.check_output(["git", "show", f"{rev}:{rel_path}"], cwd=root)
     if lf_normalize:
         raw = raw.replace(b"\r\n", b"\n")
     return hashlib.sha256(raw).hexdigest()
@@ -44,10 +41,7 @@ def git_blob_sha256(root: Path, rev: str, rel_path: str, lf_normalize: bool = Tr
 
 def git_blob_sha256_crlf(root: Path, rev: str, rel_path: str) -> str:
     """Compute Windows-CRLF equivalent SHA-256 of an LF Git blob for legacy archive verification."""
-    try:
-        raw = subprocess.check_output(["git", "show", f"{rev}:{rel_path}"], cwd=root, stderr=subprocess.DEVNULL)
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        raw = (root / rel_path).read_bytes()
+    raw = subprocess.check_output(["git", "show", f"{rev}:{rel_path}"], cwd=root)
     raw_crlf = raw.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
     return hashlib.sha256(raw_crlf).hexdigest()
 

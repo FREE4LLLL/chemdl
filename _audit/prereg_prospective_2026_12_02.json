@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "purpose": "Prospective unseen external validation on 2 brand-new CC-BY 4.0 Zenodo NIR datasets",
+  "code_sha256": {
+    "chemdl/unified_pipeline.py": "0b5e9e22c59d579a2e0a780861e732d5f40fa9a694ddd23a0071a9aa08d1aaa9",
+    "chemdl/diffprep_phys.py": "3d19e163ddec2bcd55cc03ff73296a3a4e2adf494f8ec3deb8c232c79f51e116"
+  },
+  "datasets": {
+    "Z-20931697": "https://doi.org/10.5281/zenodo.20931697 (CC-BY 4.0, Wheat DON Intact & Milled NIR, 1100-2498nm step 2nm = 700 ch, target=log1p(Total DON))",
+    "Z-4736103": "https://doi.org/10.5281/zenodo.4736103 (CC-BY 4.0, Glue-Laminated Timber MicroNIR, 108 board-averaged spectra, 125 ch, targets=moisture/density)"
+  },
+  "methods": [
+    "grid8",
+    "di_pls",
+    "coral_full",
+    "v1",
+    "v2",
+    "v2_resp"
+  ],
+  "tasks": [
+    {
+      "name": "P1_WheatDON_Milled_to_Intact",
+      "kind": "shift_form",
+      "seed": 20261202
+    },
+    {
+      "name": "P2_WheatDON_Intact_to_Milled",
+      "kind": "shift_form",
+      "seed": 20261202
+    },
+    {
+      "name": "P3_WheatDON_Austria_to_France_Intact",
+      "kind": "shift_geo",
+      "seed": 20261210
+    },
+    {
+      "name": "P4_WheatDON_Austria_iid_Intact",
+      "kind": "iid_prospective",
+      "seed": 20261220
+    },
+    {
+      "name": "P5_Timber_Std_to_Mod_Moisture",
+      "kind": "shift_surface",
+      "seed": 20261230
+    },
+    {
+      "name": "P6_Timber_Std_to_Mod_Density",
+      "kind": "shift_surface",
+      "seed": 20261240
+    },
+    {
+      "name": "P7_Timber_Std_iid_Density",
+      "kind": "iid_prospective",
+      "seed": 20261250
+    }
+  ]
+}

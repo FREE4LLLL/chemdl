@@ -16,7 +16,7 @@ from __future__ import annotations
 import numpy as np
 from scipy.signal import savgol_filter
 from sklearn.cross_decomposition import PLSRegression
-from sklearn.model_selection import KFold
+from sklearn.model_selection import GroupKFold, KFold
 
 
 # --------------------------------------------------------------------------- #
@@ -676,19 +676,30 @@ def select_leverage(X, k: int, ncomp: int = 6) -> np.ndarray:
 # --------------------------------------------------------------------------- #
 # PLS 基线：成分数在内层 CV 上选
 # --------------------------------------------------------------------------- #
-def _inner_k(X, yn, kmax, inner, seed):
+def _inner_k(X, yn, kmax, inner, seed, groups=None):
     n = len(X)
     # codex full-audit E29: 早先只按样本量限 kmax，窄波段（如只有 2 列）时
     # PLSRegression 尝试第 3 个成分会抛 ValueError。有效维度也要参与限制。
     n_feat = int(X.shape[1]) if hasattr(X, "shape") and X.ndim == 2 else n
     eff_inner = min(int(inner), n)
-    max_k = min(int(kmax), max(1, n - max(1, n // eff_inner) - 1), max(1, n_feat))
-    if max_k <= 1 or eff_inner < 2:
+    kmax = int(kmax)
+    if eff_inner < 2 or kmax <= 1 or n_feat <= 1:
+        return 1
+    if groups is None:
+        max_k = min(kmax, max(1, n - max(1, n // eff_inner) - 1), n_feat)
+        splits = list(KFold(eff_inner, shuffle=True, random_state=seed).split(X))
+    else:
+        eff_inner = min(eff_inner, len(np.unique(groups)))
+        if eff_inner < 2:
+            return 1
+        splits = list(GroupKFold(eff_inner).split(X, yn, groups))
+        max_k = min(kmax, min(len(itr) for itr, _ in splits) - 1, n_feat)
+    if max_k <= 1:
         return 1
     best_k, best_e = 1, np.inf
     for k in range(1, max_k + 1):
         errs = []
-        for itr, iva in KFold(eff_inner, shuffle=True, random_state=seed).split(X):
+        for itr, iva in splits:
             m = PLSRegression(n_components=min(k, max(1, len(itr) - 1)), scale=False)
             m.fit(X[itr], yn[itr])
             errs.append(rmsep(m.predict(X[iva]), yn[iva]))
@@ -698,10 +709,11 @@ def _inner_k(X, yn, kmax, inner, seed):
     return best_k
 
 
-def fit_pls(Xtr, ytr, kmax=10, inner=4, per_col=False, seed=0):
+def fit_pls(Xtr, ytr, kmax=10, inner=4, per_col=False, seed=0, *, groups=None):
     """返回 (predict_fn, ks)。predict_fn(X) -> (n, m) 原单位；y 内部标准化。
 
     per_col=True 时每个组分各选自己的成分数（化学计量学常规做法）。
+    groups 为逐训练行的主体 ID，成分数由 GroupKFold 选择；分组折不足时固定为 1。
     """
     Xtr = np.asarray(Xtr, np.float64)
     ytr = np.asarray(ytr, np.float64)
@@ -709,17 +721,21 @@ def fit_pls(Xtr, ytr, kmax=10, inner=4, per_col=False, seed=0):
         ytr = ytr[:, None]
     if len(Xtr) < 2:
         raise ValueError(f"fit_pls 至少需要 2 条训练样本，实际收到 {len(Xtr)} 条")
+    if groups is not None:
+        groups = np.asarray(groups)
+        if groups.shape != (len(Xtr),):
+            raise ValueError("groups 必须为与 Xtr 逐行对应的一维数组")
     ymu, ysd = ytr.mean(0), np.clip(ytr.std(0), 1e-9, None)
     yn = (ytr - ymu) / ysd
 
     if not per_col:
-        k = _inner_k(Xtr, yn, kmax, inner, seed)
+        k = _inner_k(Xtr, yn, kmax, inner, seed, groups)
         m = PLSRegression(n_components=min(k, len(Xtr) - 1), scale=False).fit(Xtr, yn)
         return (lambda X: m.predict(X) * ysd + ymu), [k] * ytr.shape[1]
 
     models, ks = [], []
     for j in range(ytr.shape[1]):
-        k = _inner_k(Xtr, yn[:, [j]], kmax, inner, seed)
+        k = _inner_k(Xtr, yn[:, [j]], kmax, inner, seed, groups)
         models.append(PLSRegression(n_components=min(k, len(Xtr) - 1),
                                     scale=False).fit(Xtr, yn[:, [j]]))
         ks.append(k)

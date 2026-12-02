@@ -1,0 +1,310 @@
+[
+  {
+    "path": "_external/uctlmir/uctlmir/corn.mat",
+    "sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+    "bytes": 1445616,
+    "bundled": false,
+    "source": "https://eigenvector.com/resources/data-sets/"
+  },
+  {
+    "path": "data_ext/ct_bench/idrc2016_wheat_parsed.npz",
+    "sha256": "72289f8df4d3c9f2ec3a84dd33640d44dc3d315336caf12c1d4a384b5d889fff",
+    "bytes": 507979,
+    "bundled": false,
+    "source": "https://www.cnirs.org/content.aspx?page_id=22&club_id=409746&module_id=239453"
+  },
+  {
+    "path": "data_ext/ct_bench/mango.mat",
+    "sha256": "707d1f27e30669aadb9e94dddfd65185bef1388a918126f6abf5d109818a3759",
+    "bytes": 8990460,
+    "bundled": false,
+    "source": "https://doi.org/10.17632/b9d6s334s5.1"
+  },
+  {
+    "path": "data_ext/ct_bench/Melamine_Dataset.mat",
+    "sha256": "001f5228f442805e99a5c9fa61388a5cb28076c6efe5232fe4c1c54181d16182",
+    "bytes": 19541607,
+    "bundled": false,
+    "source": "https://github.com/RNL1/Melamine-Dataset"
+  },
+  {
+    "path": "data_ext/ct_bench/neospectra_blind_holdout_parsed.npz",
+    "sha256": "5cacbc4353bf890187a74982972aaf97a89b2243bc44424fe48a74c1adecdc8b",
+    "bytes": 7023886,
+    "bundled": false,
+    "source": "https://explorer.soilspectroscopy.org/"
+  },
+  {
+    "path": "data_ext/ct_bench/neospectra_nir_v1.2.csv.gz",
+    "sha256": "4cb3b1cbf39460c507a6956cec5670394123ef93b27bbafb68e7cda9850f74a4",
+    "bytes": 12929256,
+    "bundled": false,
+    "source": "https://explorer.soilspectroscopy.org/"
+  },
+  {
+    "path": "data_ext/ct_bench/neospectra_soillab_v1.2.csv.gz",
+    "sha256": "5d00a03c9c8272466b62dfbab1e9b3c4d88f507bc57aa8715ca3684f8d1084a6",
+    "bytes": 117575,
+    "bundled": false,
+    "source": "https://explorer.soilspectroscopy.org/"
+  },
+  {
+    "path": "data_ext/ct_bench/nirshootout2.mat",
+    "sha256": "a3411ae90ba84738c3c355ca206c1d087513d5c1bd8f78dc18cf246e4d5f13fc",
+    "bytes": 2867903,
+    "bundled": false,
+    "source": "https://eigenvector.com/resources/data-sets/"
+  },
+  {
+    "path": "data_ext/ct_bench/sdop_nir_data.mat",
+    "sha256": "a6e65e2ebb9e7eabf77b7ecce4d0190fe2f24ce5de1f2f33f6d9b2d203942f8a",
+    "bytes": 196991,
+    "bundled": false,
+    "source": "Development loader auxiliary file; see original data provider or supply the exact local snapshot."
+  },
+  {
+    "path": "data_ext/ct_bench/wheatA1_20048.mat",
+    "sha256": "2a6a14591e11976127ce2d0dd4cb0ec6ba3415f7162f800e1bef3a288bfc8c6c",
+    "bytes": 1401184,
+    "bundled": false,
+    "source": "https://www.cnirs.org/content.aspx?page_id=22&club_id=409746&module_id=239453"
+  },
+  {
+    "path": "data_ext/ct_bench/wheatA3_48200.mat",
+    "sha256": "f405f2e9eeff1825e51808bf372604746fb7c73372c4ade37d5e96e4c36e85a8",
+    "bytes": 1401542,
+    "bundled": false,
+    "source": "https://www.cnirs.org/content.aspx?page_id=22&club_id=409746&module_id=239453"
+  },
+  {
+    "path": "data_ext/diesel/SWRI_Diesel_NIR.mat",
+    "sha256": "fd45c863e61254552f0901f36608bc5d94f6c83ca1a7cf6afbdc1f696bcd63cb",
+    "bytes": 2586656,
+    "bundled": false,
+    "source": "https://eigenvector.com/resources/data-sets/"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Barley_sensAIfood_Moist_985_NIRS5000_CRAW.csv",
+    "sha256": "009228a3a51b92a2904d4f426769678a6271d4e389a10efa1150a56125917f7f",
+    "bytes": 6890767,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Maize_sensAIfood_Moist_585_NIRS5000_CRAW.csv",
+    "sha256": "82cb3001f5a7a8f6c2904fa923368ff409137e7f17f64ac06f7df80d0bba3f7c",
+    "bytes": 4039861,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Spelt_sensAIfood_Moist_198_XDS_CRAW.csv",
+    "sha256": "fecec66634911c49ce863a37c62bcf19f2f9a7bda0520cc607553c3cec68e21c",
+    "bytes": 2056147,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Spelt_sensAIfood_Moist_411_XDS_CRAW.csv",
+    "sha256": "534a6bf9c8d6dba88b5c009e13812ad7b1ff5a5c1c45c854bfd9111f8a2c6346",
+    "bytes": 4253078,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Wheat2_sensAIfood_Moist_500_XDS_CRAW.csv",
+    "sha256": "218ac3c4575bd2dfc918cd092c56a11d01f4edec560237a2362ba007481b095b",
+    "bytes": 5177050,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Wheat_sensAIfood_Moist_3305_NIRS5000_CRAW.csv",
+    "sha256": "291d4dff771ea696d288f97224cabb8c71cb790d8f83c08bf11a88cba9edaa29",
+    "bytes": 22831231,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/Wheat_sensAIfood_Moist_500_XDS_CRAW.csv",
+    "sha256": "bdec7c9f55d3a765e5645749b850b75ce3253e527ae9f8951ba7205dfc9ec1bf",
+    "bytes": 5189813,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture/WheatDurum_sensAIfood_Moist_170_XDS_CRAW.csv",
+    "sha256": "7f7c1f7993365f256505c692be1439ef372c33f03b3529b19a604be23ec61b8b",
+    "bytes": 1744794,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture_and_Protein/Barley_sensAIfood_Prot_Moist_636_XDS_CRAW.csv",
+    "sha256": "a5a7ae183efe0d3d3d474246ef535a747e0f7ef54c1c80009a51eec95702dc1a",
+    "bytes": 6652125,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Moisture_and_Protein/WheatDurum_sensAIfood_Prot_Moist_500_XDS_CRAW.csv",
+    "sha256": "589cca588f8945179086f5cda5d49aa5c7c127e80fba4b6d1fac2c4012848c51",
+    "bytes": 5108839,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/Barley_sensAIfood_Protein_2096_NIRS5000_CRAW.csv",
+    "sha256": "5fe31ae3ac5b82cca24f15349963351c24aa2b6555c804771470128fb92c546b",
+    "bytes": 14658454,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/Maize_sensAIfood_Protein_549_NIRS5000_CRAW.csv",
+    "sha256": "c7d0e60e279dbc8946767f3581fac724db623762ecce234fabfe0fb3ef1d7dc0",
+    "bytes": 3790686,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/Spelt_sensAIfood_Protein_411_XDS_CRAW.csv",
+    "sha256": "d61ad0fcf30846dfa8def2bedd69f6eb9459864f8e30217f89c2db3a548871d5",
+    "bytes": 4253071,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/Wheat_sensAIfood_Protein_231_XDS_CRAW.csv",
+    "sha256": "b45c4367cda6b08be52302aba9c165c30691bac1079371a2763988721a0a6766",
+    "bytes": 2390625,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/Wheat_sensAIfood_Protein_500_XDS_CRAW.csv",
+    "sha256": "549d89ece57b50ef23eb086c9d45e63ce788cbb52c9f3ae32f9fe2455c46cce8",
+    "bytes": 5172841,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/Wheat_sensAIfood_Protein_5046_NIRS5000_CRAW.csv",
+    "sha256": "1c10f28fd8dd5a5756f3ad85cdedbf43bcef62abf88ac985508a378c196e09d4",
+    "bytes": 34865985,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/craw/Protein/WheatDurum_sensAIfood_Protein_125_XDS_CRAW.csv",
+    "sha256": "469e5050f2cfc4f74ae0577b9bbc31b87be792b16cb679fae922f46432bfc33a",
+    "bytes": 1280688,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16108496"
+  },
+  {
+    "path": "data_ext/industrial/milk_transmittance_zenodo8263430.csv",
+    "sha256": "298f622d937c4517e3e841ccefe650a61f9ba29d75e9ba738e65e8d90eae7256",
+    "bytes": 11343720,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.8263430"
+  },
+  {
+    "path": "data_ext/prospective_2026_12_02/z20931697_wheat_don/nirs_intact.xlsx",
+    "sha256": "a3257b1a8b4cf6cdc1e6167cc04df6d325ca13f89d530d230acda8548ea1c302",
+    "bytes": 15844869,
+    "bundled": true,
+    "source": "https://doi.org/10.5281/zenodo.20931697"
+  },
+  {
+    "path": "data_ext/prospective_2026_12_02/z20931697_wheat_don/nirs_milled.xlsx",
+    "sha256": "12107cbc3577ebf9786bb62ea0d5a4ead903637d09a09078cbd03cec5763f993",
+    "bytes": 15256544,
+    "bundled": true,
+    "source": "https://doi.org/10.5281/zenodo.20931697"
+  },
+  {
+    "path": "data_ext/prospective_2026_12_02/z4736103_timber_micronir/raw microNIR spectra.txt",
+    "sha256": "ec6f4ec6078094af26d796e83e955908747ff6fbbde2ef8886ac0b770242ab54",
+    "bytes": 1450542,
+    "bundled": true,
+    "source": "https://doi.org/10.5281/zenodo.4736103"
+  },
+  {
+    "path": "data_ext/prospective_2026_12_02/z4736103_timber_micronir/reference data.txt",
+    "sha256": "65b250cb6b94d147bbc5585f6b285caddea1eb38251ea6b0133fce2ece7b9e21",
+    "bytes": 12149,
+    "bundled": true,
+    "source": "https://doi.org/10.5281/zenodo.4736103"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z16783068_mlnir/MLNIRdata_matrixXY_NirSpectrum_DensityNormalized.mat",
+    "sha256": "c379a90f6a03cc474a0ecd03949f2d813e0993c550bab8df00d53040dd0fae5b",
+    "bytes": 5294536,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16783068"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z16811137_residual_oil/residual-oil-nir-analysis-1.0.1.zip",
+    "sha256": "f5ad9f88acf314e1dde24da65c95849c9d514a2bda9cf5d156fb5d3166a5868a",
+    "bytes": 8394265,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.16811137"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z17941270_austrian_soil/Austrian NIR Soil Spectral Library_V4.xlsx",
+    "sha256": "481fbd73c7f2365db54605845112f521b1285b389b88578a741d920d9d02b82a",
+    "bytes": 37442110,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.17941270"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z4609414_walnut/Measured_value+Raw_spectral_data.xlsx",
+    "sha256": "dd3f21a5e934db44c895d59235ab91307aa31f41d3ce6ac8e083f64b4d65e2e3",
+    "bytes": 2303294,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.4609414"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z4991924_tree_nsc/NSC_data.csv",
+    "sha256": "2bdf49f577d7583bdb1d1079889dc899541f96d56b41f4afdc43179a69c91a34",
+    "bytes": 13626,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.4991924"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z4991924_tree_nsc/spectra_data.csv",
+    "sha256": "efc6eacb8291695f55cc95ed903577398b68623e617faf13a6a9d28ebd6294bf",
+    "bytes": 12885431,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.4991924"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z7809305_pea_forage/2019_GN_Hyperspectral&GroundReferenceData.xlsx",
+    "sha256": "d33eb2fee1c0a36eb12634ca67cabe88c7d336cfd5403e9662069eb2673ab435",
+    "bytes": 703941,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.7809305"
+  },
+  {
+    "path": "data_ext/round3_unseen/Z7809305_pea_forage/2020_PM_Hyperspectral&GroundReferenceData.xlsx",
+    "sha256": "3ba2f5a842f6835b4815c12cc971d8eb64bd757d8b742e11ac7f95b9ec34bd40",
+    "bytes": 699919,
+    "bundled": false,
+    "source": "https://doi.org/10.5281/zenodo.7809305"
+  },
+  {
+    "path": "data_raw/corn.npz",
+    "sha256": "8125142a3c45509e14a6ee76356034eee40234a79e12465c0f29d108b0f63135",
+    "bytes": 1028012,
+    "bundled": false,
+    "source": "https://eigenvector.com/resources/data-sets/"
+  },
+  {
+    "path": "data_raw/tablets.npz",
+    "sha256": "ca94122ab21f386b97adc0de64eb1e685092f12f0511ad768f61a17a424b7db8",
+    "bytes": 5415256,
+    "bundled": false,
+    "source": "https://eigenvector.com/resources/data-sets/"
+  }
+]
