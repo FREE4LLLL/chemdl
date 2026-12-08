@@ -1,0 +1,20 @@
+{
+  "schema_version": "2026-12-04",
+  "archive": "artifacts/res_prospective_blind_2026_12_02.json",
+  "total_external_runs": 35,
+  "scorable_folds": 30,
+  "evaluable_drift_folds": 20,
+  "legacy_summary_warning": "summary.prospective_5_shift_geom_vs_grid8 in res_prospective_blind_2026_12_02.json (v2=0.5712) includes non-evaluable P5 (stored v2 mean ~2.83e9 from constant 7% source moisture / SD floor). Kept in the frozen JSON for hash traceability only; manuscript Table 6 and verifier strictly restrict drift aggregation to valid_drift_codes=['P1','P2','P3','P6'].",
+  "valid_drift_codes": ["P1", "P2", "P3", "P6"],
+  "valid_iid_control_codes": ["P4", "P7"],
+  "excluded_non_evaluable_codes": ["P5"],
+  "tasks": [
+    {"code": "P1", "name": "P1_WheatDON_Milled_to_Intact", "dataset": "Wheat_DON", "role": "drift", "folds": 5, "scorable": true, "included_in_drift_summary": true},
+    {"code": "P2", "name": "P2_WheatDON_Intact_to_Milled", "dataset": "Wheat_DON", "role": "drift", "folds": 5, "scorable": true, "included_in_drift_summary": true},
+    {"code": "P3", "name": "P3_WheatDON_Austria_to_France_Intact", "dataset": "Wheat_DON", "role": "drift", "folds": 5, "scorable": true, "included_in_drift_summary": true},
+    {"code": "P4", "name": "P4_WheatDON_Austria_iid_Intact", "dataset": "Wheat_DON", "role": "iid_control", "folds": 5, "scorable": true, "included_in_drift_summary": false},
+    {"code": "P5", "name": "P5_Timber_Std_to_Mod_Moisture", "dataset": "Timber_MicroNIR", "role": "non_evaluable", "folds": 5, "scorable": false, "included_in_drift_summary": false, "exclusion_reason": "Constant 7% kiln-dried source reference moisture across all 54 standard-surface source specimens (zero source variance)"},
+    {"code": "P6", "name": "P6_Timber_Std_to_Mod_Density", "dataset": "Timber_MicroNIR", "role": "drift", "folds": 5, "scorable": true, "included_in_drift_summary": true},
+    {"code": "P7", "name": "P7_Timber_Std_iid_Density", "dataset": "Timber_MicroNIR", "role": "iid_control", "folds": 5, "scorable": true, "included_in_drift_summary": false}
+  ]
+}
